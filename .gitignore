@@ -1,0 +1,5 @@
+# Binary — too large to track, download via install.sh
+bin/
+
+# Stderr logs — noise
+results/*.stderr.log

@@ -1,0 +1,11 @@
+/proc
+/sys
+/dev
+/run
+/snap
+/tmp
+/var/lib/docker
+/var/lib/containerd
+/var/lib/kubelet
+results
+bin
